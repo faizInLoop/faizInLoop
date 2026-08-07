@@ -1,4 +1,3 @@
-# faizlnLoop
 <h1 align="center">Hi 👋, I'm Faiz Hassan</h1>
 <h3 align="center">CSE-AI Student | Aspiring Full Stack Developer | AI Enthusiast</h3>
 
