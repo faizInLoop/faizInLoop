@@ -22,6 +22,14 @@
 - 🌱 Currently learning **React.js** and **Node.js**
 
 ---
+<p align="center">
+  <a href="https://faizinloop.github.io/portfolio/">🌐 Portfolio</a> •
+  <a href="https://github.com/faizInLoop">GitHub</a> •
+  <a href="https://www.linkedin.com/in/faiz-h-linked-in">LinkedIn</a> •
+  <a href="mailto:faiz.hassan.work@gmail.com">Email</a>
+</p>
+
+---
 
 ## 🛠️ Tech Stack
 
