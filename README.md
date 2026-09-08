@@ -16,7 +16,7 @@
 
 - 🎓 B.Tech CSE Student
 - 💻 Learning **Full Stack Web Development**
-- 📚 Solving **DSA in C++** (Striver A2Z)
+- 📚 Solving **DSA in C++** (Striver A2Z + Apna College)
 - 🤖 Interested in **AI & Machine Learning**
 - 🚀 Building projects to prepare for placements
 - 🌱 Currently learning **React.js** and **Node.js**
