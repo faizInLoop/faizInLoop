@@ -1,28 +1,26 @@
-<a href="https://faizinloop.github.io/portfolio/#home"><img align="right" width="105" src="https://faizinloop.github.io/portfolio/assets/faiz-port.jpeg" alt="Faiz Hassan"></a>
+<img src="./profile-cover.svg" width="100%" alt="Faiz Hassan · Software engineering and applied ML · MAIT, New Delhi · Class of 2027">
 
-# Hi, I’m Faiz 👋
+<p align="center"><a href="https://faizinloop.github.io/portfolio/#home"><b>Portfolio ↗</b></a>　·　<a href="https://faizinloop.github.io/portfolio/assets/Faiz-Hassan-Resume.pdf">Résumé ↓</a>　·　<a href="https://www.linkedin.com/in/faiz-h-linked-in">LinkedIn</a>　·　<a href="mailto:faiz.hassan.work@gmail.com">Email</a></p>
 
-I’m a final-year **Computer Science & Engineering (AI)** student at Maharaja Agrasen Institute of Technology in New Delhi. I build web apps that put machine learning to work, from spotting debris in underwater photos to helping learners choose a lesson difficulty.
+I’m a final-year CSE (AI) student at MAIT with a **9.22 CGPA**. I like building things people can try, from an underwater debris detector to a lesson that adapts while you read. I’m looking for a **six-month software engineering or AI/ML internship starting January 2027**.
 
-**May 2027 graduate** · **9.22 CGPA** · Open to six-month software engineering and AI/ML internships starting January 2027.
+## Selected work
 
-[Portfolio](https://faizinloop.github.io/portfolio/#home) · [Résumé (PDF)](https://faizinloop.github.io/portfolio/assets/Faiz-Hassan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/faiz-h-linked-in) · [Email](mailto:faiz.hassan.work@gmail.com)
+### 🧠 CogFlow
+**An adaptive learning app that lets the learner choose the pace.** I built the classifier that summarizes 11 webcam samples into 28 features. When its predictions stay consistent over time, the app offers to adjust the lesson difficulty. The camera frames stay in the browser.
 
-## Featured project
+`React` `face-api.js` `Logistic regression`　·　[Explore the code ↗](https://github.com/faizInLoop/CogFlow-Minor-Project)
 
-### [CogFlow](https://github.com/faizInLoop/CogFlow-Minor-Project) · Adaptive learning in the browser
+### 🌊 Marine Debris Detector
+Upload an underwater photo to see which pieces of debris the model picks out. I trained a detector for **15 debris classes** and measured **82.9% mAP@50** across 1,001 validation images.
 
-A single expression is a noisy signal. For CogFlow, I engineered **28 features across 11 webcam samples** and used logistic regression to estimate flow, overload or boredom. The browser smooths the predictions before suggesting a change in lesson difficulty. Camera frames stay on the device, and the learner decides whether to switch.
+`Python` `YOLO` `Streamlit`　·　[Try the detector ↗](https://marine-debris-detector-app.streamlit.app/)
 
-`React` `Express` `MongoDB` `face-api.js` `Logistic regression`
+### 🩺 Smart Medic
+An emergency triage simulator built around a priority queue. Reassess a patient or advance the simulation clock to see how severity and waiting time change the treatment order.
 
-## More projects
+`Python` `Priority queues` `Pytest`　·　[Try the simulator ↗](https://smart-medic.streamlit.app/)
 
-| Project | What I built |
-| --- | --- |
-| **[Marine Debris Detector ↗](https://marine-debris-detector-app.streamlit.app/)** | A Streamlit app that detects 15 types of underwater debris in photos. My YOLO model reached **82.9% mAP@50 on 1,001 validation images**. |
-| **[Smart Medic ↗](https://smart-medic.streamlit.app/)** | An emergency triage simulator in Python. Its priority queue updates as patients wait or are reassessed. Pytest regression tests cover the queue logic. |
+---
 
-## Beyond the screen
-
-I practice data structures and algorithms in **C++**. At **AIvolutions**, MAIT’s AI society, I’ve also led photography and coordinated technical events.
+Away from these projects, I practice DSA in **C++** and have led photography and coordinated events for **AIvolutions**, MAIT’s AI society.
