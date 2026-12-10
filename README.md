@@ -1,94 +1,28 @@
-<h1 align="center">Hi 👋, I'm Faiz Hassan</h1>
-<h3 align="center">CSE-AI Student | Aspiring Full Stack Developer | AI Enthusiast</h3>
+<a href="https://faizinloop.github.io/portfolio/#home"><img align="right" width="105" src="https://faizinloop.github.io/portfolio/assets/faiz-port.jpeg" alt="Faiz Hassan"></a>
 
-<p align="center">
-  <a href="https://linkedin.com/in/faiz-h-linked-in" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:faiz.hassan.work@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+# Hi, I’m Faiz 👋
 
----
+I’m a final-year **Computer Science & Engineering (AI)** student at Maharaja Agrasen Institute of Technology in New Delhi. I build web apps that put machine learning to work, from spotting debris in underwater photos to helping learners choose a lesson difficulty.
 
-## 👨‍💻 About Me
+**May 2027 graduate** · **9.22 CGPA** · Open to six-month software engineering and AI/ML internships starting January 2027.
 
-- 🎓 B.Tech CSE Student
-- 💻 Learning **Full Stack Web Development**
-- 📚 Solving **DSA in C++** (Striver A2Z + Apna College)
-- 🤖 Interested in **AI & Machine Learning**
-- 🚀 Building projects to prepare for placements
-- 🌱 Currently learning **React.js** and **Node.js**
+[Portfolio](https://faizinloop.github.io/portfolio/#home) · [Résumé (PDF)](https://faizinloop.github.io/portfolio/assets/Faiz-Hassan-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/faiz-h-linked-in) · [Email](mailto:faiz.hassan.work@gmail.com)
 
----
-<p align="center">
-  <a href="https://faizinloop.github.io/portfolio/">🌐 Portfolio</a> •
-  <a href="https://github.com/faizInLoop">GitHub</a> •
-  <a href="https://www.linkedin.com/in/faiz-h-linked-in">LinkedIn</a> •
-  <a href="mailto:faiz.hassan.work@gmail.com">Email</a>
-</p>
+## Featured project
 
----
+### [CogFlow](https://github.com/faizInLoop/CogFlow-Minor-Project) · Adaptive learning in the browser
 
-## 🛠️ Tech Stack
+A single expression is a noisy signal. For CogFlow, I engineered **28 features across 11 webcam samples** and used logistic regression to estimate flow, overload or boredom. The browser smooths the predictions before suggesting a change in lesson difficulty. Camera frames stay on the device, and the learner decides whether to switch.
 
-### 💻 Languages
+`React` `Express` `MongoDB` `face-api.js` `Logistic regression`
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,js,python,java,php" />
-</p>
+## More projects
 
-### 🌐 Frontend
+| Project | What I built |
+| --- | --- |
+| **[Marine Debris Detector ↗](https://marine-debris-detector-app.streamlit.app/)** | A Streamlit app that detects 15 types of underwater debris in photos. My YOLO model reached **82.9% mAP@50 on 1,001 validation images**. |
+| **[Smart Medic ↗](https://smart-medic.streamlit.app/)** | An emergency triage simulator in Python. Its priority queue updates as patients wait or are reassessed. Pytest regression tests cover the queue logic. |
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
+## Beyond the screen
 
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### 🛠️ Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-## 🚀 Current Focus
-
-- 🌐 Full Stack Development
-- 📚 DSA & Competitive Programming
-- 🤖 AI & ML
-- 💼 Placement Preparation
-- 🚀 Building Real-World Projects
-
----
-
-## 📫 Connect With Me
-
-<p>
-
-<a href="https://linkedin.com/in/faiz-h-linked-in">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my profile!
-
-</p>
+I practice data structures and algorithms in **C++**. At **AIvolutions**, MAIT’s AI society, I’ve also led photography and coordinated technical events.
